@@ -1,0 +1,46 @@
+:root {
+  font: 16px/1.45 system-ui, sans-serif;
+  color: #17263b;
+  background: #eef3f6;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { max-width: 1152px; margin: auto; padding: 28px 32px; }
+h1, h2, p { margin: 0; }
+h1 { font-size: 34px; letter-spacing: -0.035em; }
+h2 { font-size: 21px; margin-bottom: 12px; }
+header p, .muted { color: #4b5c6e; }
+section {
+  background: #fff;
+  padding: 20px;
+  border: 1px solid #d5e0e6;
+  border-radius: 12px;
+}
+.stats { margin: 20px 0 16px; display: flex; flex-wrap: wrap; gap: 12px 32px; }
+.stats strong { margin-left: 6px; font-size: 19px; }
+.workspace { display: grid; grid-template-columns: minmax(0, .85fr) minmax(0, 1.15fr); gap: 16px; align-items: start; }
+.workspace > div > section + section { margin-top: 16px; }
+.field-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+label { display: block; margin-top: 10px; font-size: 14px; font-weight: 600; }
+input, select, button { font: inherit; border: 1px solid #9aafbd; border-radius: 7px; color: inherit; background: #fff; padding: 7px 10px; }
+input, select { display: block; width: 100%; margin-top: 3px; }
+button { cursor: pointer; font-size: 14px; }
+button:hover { background: #edf4f7; }
+button[aria-pressed="true"], button.primary { background: #145364; border-color: #145364; color: #fff; }
+.status-filters, .actions { display: flex; flex-wrap: wrap; gap: 6px; }
+section > button, form .actions { margin-top: 12px; }
+:focus-visible { outline: 3px solid #246c95; outline-offset: 3px; }
+.task-list { list-style: none; padding: 0; margin: 5px 0 0; }
+.task { border-top: 1px solid #d5e0e6; padding: 10px 0; overflow-wrap: anywhere; }
+.task:last-child { padding-bottom: 0; }
+.task-heading { display: flex; flex-wrap: wrap; gap: 5px 10px; align-items: baseline; justify-content: space-between; }
+.badge { padding: 2px 8px; background: #e9f0f7; color: #23465d; border-radius: 7px; font-size: 13px; }
+.badge.completed { background: #dceddf; color: #244e31; }
+.task .muted { margin: 1px 0 6px; font-size: 14px; }
+.task button { padding: 3px 8px; }
+.error, [role="alert"] { color: #a12621; font-size: 14px; }
+.error:empty { display: none; }
+@media (max-width: 800px) {
+  main { padding: 20px; }
+  .workspace { grid-template-columns: 1fr; }
+}
